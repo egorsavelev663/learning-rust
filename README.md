@@ -1,16 +1,20 @@
 # Learning Rust
 
-This repository contains my Rust learning journey.
+This repository documents my journey learning Rust for Solana smart contract development.
 
 ## Goals
 
-- Learn Rust basics
+- Learn Rust fundamentals
 - Learn Cargo
-- Build simple CLI programs
-- Prepare for Solana smart contract development
+- Learn ownership and borrowing
+- Prepare for Anchor framework
+- Prepare for Solana smart contracts
 
 ## Progress
 
+- [x] GitHub repository created
+- [ ] Rust installed
+- [ ] First Rust program
 - [ ] Variables
 - [ ] Functions
 - [ ] Structs
